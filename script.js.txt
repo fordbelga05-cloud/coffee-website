@@ -1,0 +1,4 @@
+document.getElementById("orderBtn").onclick = () => {
+    alert("Ordering soon! 😉");
+};
+
